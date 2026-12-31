@@ -110,6 +110,7 @@ val APP_FONTS: List<Triple<String, String, androidx.compose.ui.text.font.FontFam
         Triple("LEXEND", "Lexend (easy reading)", variable(com.advnotes.app.R.font.lexend)),
         Triple("CAVEAT", "Caveat (handwriting)", variable(com.advnotes.app.R.font.caveat)),
         Triple("SRIRACHA", "Sriracha (handwriting)", androidx.compose.ui.text.font.FontFamily(androidx.compose.ui.text.font.Font(com.advnotes.app.R.font.sriracha))),
+        Triple("TABLICZKA", "Tabliczka (moje pismo)", androidx.compose.ui.text.font.FontFamily(androidx.compose.ui.text.font.Font(com.advnotes.app.R.font.tabliczka_prosta))),
         Triple("MONO", "JetBrains Mono", variable(com.advnotes.app.R.font.jetbrains_mono)),
     )
 }
